@@ -2,3 +2,4 @@
 snowflake-snowpark-python==1.22.0
 streamlit
 setuptools<81
+requests
